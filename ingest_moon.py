@@ -43,8 +43,8 @@ for i in range(7): # 7 locations
       "moonset_utc": moonset,
   })
 
-os.makedirs("data/raw/weather", exist_ok=True)
-out_path = f"data/raw/weather/moon_{start_date.isoformat()}.json"
+os.makedirs("data/raw/moon", exist_ok=True)
+out_path = f"data/raw/moon/moon_{start_date.isoformat()}.json"
 with open(out_path, "w") as f:
   json.dump(results, f, indent=2)
 
