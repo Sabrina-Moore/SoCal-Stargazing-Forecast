@@ -2,8 +2,8 @@
 
 An automated, zero-cost cloud data engineering pipeline that tracks and scores weekly stargazing conditions across Southern California,comparing urban viewing spots against dark-sky destinations using a Medallion Architecture structure in Databricks.
 
-![SoCal Stargazing Forecast Dashboard](assets/dashboard-screenshot.png)
-<!-- Replace the path above with a screenshot of your published Databricks dashboard -->
+![SoCal Stargazing Forecast Dashboard](dashboard.png)
+
 
 ---
 
