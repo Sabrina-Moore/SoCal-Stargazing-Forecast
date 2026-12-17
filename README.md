@@ -25,9 +25,8 @@ checking several different weather and cloud-cover websites, while cross-referen
 
 * **Classes 1–2 (Truly Dark / Typical Dark):** Remote desert and backcountry sites (e.g., Death Valley, Joshua Tree) where the Milky Way is visible and faint deep-sky objects are viewable by telescope.
 * **Classes 3–5 (Rural to Suburban):** Mountain and foothill locations (e.g., Mount Pinos, Topanga) with moderate skyglow along the horizon.
-* **Classes 8–9 (City / Inner-City):** Urban viewing spots (e.g., Griffith Park, Garvey Ranch) where heavy light domes wash out faint stars, limiting observing primarily to bright planets, the Moon, and major constellations.
-
-
+* **Classes 6–7 (Bright Suburban / Suburban-Urban Transition):** Heavily populated suburban areas where the entire sky has a grayish-white glow, the Milky Way is invisible and viewing is largely limited to brighter deep-sky objects, star clusters, planets, and the Moon.
+* **Classes 8–9 (City / Inner-City):** Urban viewing spots (e.g., Griffith Park, Garvey Ranch) where heavy light washes out faint stars, limiting observing primarily to bright planets, the Moon, and major constellations.
 ---
 
 ## Architecture & Tech Stack
