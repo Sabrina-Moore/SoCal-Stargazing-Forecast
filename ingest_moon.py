@@ -18,7 +18,7 @@ sun = ephem.Sun()
 results = []
 start_date = date.today()
 
-for i in range(7):
+for i in range(7): # 7 locations
   target_date = start_date + timedelta(days=i)
   observer.date = f"{target_date.isoformat()} 04:00:00"  # UTC is 8 hours ahead of PST 
   moon.compute(observer)
@@ -43,8 +43,8 @@ for i in range(7):
       "moonset_utc": moonset,
   })
 
-os.makedirs("data/raw/moon", exist_ok=True)
-out_path = f"data/raw/moon/moon_{start_date.isoformat()}.json"
+os.makedirs("data/raw/weather", exist_ok=True)
+out_path = f"data/raw/weather/moon_{start_date.isoformat()}.json"
 with open(out_path, "w") as f:
   json.dump(results, f, indent=2)
 
