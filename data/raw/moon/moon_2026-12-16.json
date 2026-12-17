@@ -1,0 +1,44 @@
+[
+  {
+    "date": "2026-12-16",
+    "moon_illumination_pct": 39.48,
+    "moonrise_utc": "2026-12-16T19:35:36.971525",
+    "moonset_utc": "2026-12-16T06:55:52.816513"
+  },
+  {
+    "date": "2026-12-17",
+    "moon_illumination_pct": 49.41,
+    "moonrise_utc": "2026-12-17T20:01:25.029465",
+    "moonset_utc": "2026-12-17T07:54:32.851638"
+  },
+  {
+    "date": "2026-12-18",
+    "moon_illumination_pct": 59.66,
+    "moonrise_utc": "2026-12-18T20:29:09.986383",
+    "moonset_utc": "2026-12-18T08:55:23.665209"
+  },
+  {
+    "date": "2026-12-19",
+    "moon_illumination_pct": 69.84,
+    "moonrise_utc": "2026-12-19T21:00:39.778401",
+    "moonset_utc": "2026-12-19T09:59:41.746592"
+  },
+  {
+    "date": "2026-12-20",
+    "moon_illumination_pct": 79.44,
+    "moonrise_utc": "2026-12-20T21:38:09.252159",
+    "moonset_utc": "2026-12-20T11:08:19.767738"
+  },
+  {
+    "date": "2026-12-21",
+    "moon_illumination_pct": 87.87,
+    "moonrise_utc": "2026-12-21T22:24:14.350085",
+    "moonset_utc": "2026-12-21T12:20:58.003964"
+  },
+  {
+    "date": "2026-12-22",
+    "moon_illumination_pct": 94.46,
+    "moonrise_utc": "2026-12-22T23:21:05.924604",
+    "moonset_utc": "2026-12-22T13:35:02.998775"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "site_id": "griffith",
+    "name": "Griffith Observatory",
+    "lat": 34.118404,
+    "lon": -118.300514,
+     "bortle_class": 9
+  },
+  {
+    "site_id": "garvey_ranch",
+    "name": "Garvey Ranch Park Observatory",
+    "lat": 34.05265717970799,
+    "lon": -118.1138419752356,
+    "bortle_class": 9
+  },
+  {
+    "site_id": "topanga_state",
+    "name": "Topanga State Park",
+    "lat": 34.093182,
+    "lon": -118.587318,
+    "bortle_class": 5
+  },
+  {
+    "site_id": "mount_wilson",
+    "name": "Mount Wilson Observatory",
+    "lat": 34.2259,
+    "lon": -118.0570,
+    "bortle_class": 5
+  },
+  {
+    "site_id": "joshua_tree",
+    "name": "Joshua Tree National Park",
+    "lat": 33.8819,
+    "lon": -115.9007,
+    "bortle_class": 3
+  },
+  {
+    "site_id": "leo_carillo",
+    "name": "Leo Carillo Campground (Santa Monica Mountains)",
+    "lat": 34.04511,
+    "lon": -118.93599,
+    "bortle_class": 4
+
+  }
+
+]
